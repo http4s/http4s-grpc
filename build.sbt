@@ -17,6 +17,9 @@ inThisBuild(
       name = Some("Scripted tests"),
       cond = Some("matrix.project == 'http4s-grpcJVM' && matrix.java == 'temurin@17'"),
     ),
+    mergifyLabelPaths := Map.empty,
+    mergifyRequiredJobs += "site",
+    mergifyStewardConfig ~= (_.map(_.withAuthor("http4s-steward[bot]"))),
     tlSiteKeepFiles := false,
   )
 )
