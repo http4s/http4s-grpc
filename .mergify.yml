@@ -10,12 +10,12 @@ pull_request_rules:
   conditions:
   - author=http4s-steward[bot]
   - body~=labels:.*early-semver-patch
-  - status-success=Test (ubuntu-22.04, 2.13, temurin@17, http4s-grpcJVM)
-  - status-success=Test (ubuntu-22.04, 2.13, temurin@17, http4s-grpcJS)
-  - status-success=Test (ubuntu-22.04, 2.13, temurin@17, http4s-grpcNative)
-  - status-success=Test (ubuntu-22.04, 3, temurin@17, http4s-grpcJVM)
-  - status-success=Test (ubuntu-22.04, 3, temurin@17, http4s-grpcJS)
-  - status-success=Test (ubuntu-22.04, 3, temurin@17, http4s-grpcNative)
-  - status-success=Generate Site (ubuntu-22.04, temurin@17)
+  - check-success=Test (ubuntu-22.04, 2.13, temurin@17, http4s-grpcJVM)
+  - check-success=Test (ubuntu-22.04, 2.13, temurin@17, http4s-grpcJS)
+  - check-success=Test (ubuntu-22.04, 2.13, temurin@17, http4s-grpcNative)
+  - check-success=Test (ubuntu-22.04, 3, temurin@17, http4s-grpcJVM)
+  - check-success=Test (ubuntu-22.04, 3, temurin@17, http4s-grpcJS)
+  - check-success=Test (ubuntu-22.04, 3, temurin@17, http4s-grpcNative)
+  - check-success=Generate Site (ubuntu-22.04, temurin@17)
   actions:
     merge: {}
