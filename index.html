@@ -1,149 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
-  
   <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="generator" content="Typelevel Laika + Helium Theme" />
-  <title>http4s-grpc</title>
-  
-  <meta name="author" content="Christopher Davenport"/>
-  
-  
-  <meta name="description" content="site"/>
-  
-  
-  
-  <link rel="icon"  type="image/svg+xml" href="images/http4s-favicon.svg"/>
-  
-  <link rel="icon" sizes="32x32" type="image/png" href="images/http4s-favicon.png"/>
-  
-  
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:400,700">
-  
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fira+Mono:500">
-  
-  <link rel="stylesheet" type="text/css" href="helium/site/icofont.min.css" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="generator" content="Typelevel Laika + Helium Theme" />
+    <title>Http4s gRPC · Functional gRPC for Scala</title>
+    
+      <meta name="author" content="Christopher Davenport"/>
+    
+    
+      <meta name="description" content="Pure gRPC for http4s, with clients and servers generated from Protobuf."/>
+      <meta property="og:description" content="Pure gRPC for http4s, with clients and servers generated from Protobuf."/>
+    
+    <meta name="theme-color" content="#192629"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:site_name" content="Http4s gRPC"/>
+    <meta property="og:title" content="Http4s gRPC · Functional gRPC for Scala"/>
+    <meta property="og:image" content="https://http4s.github.io/http4s-grpc/img/social-preview.png"/>
+    <meta property="og:image:width" content="1200"/>
+    <meta property="og:image:height" content="630"/>
+    <meta property="og:image:alt" content="Http4s gRPC · Functional gRPC for Scala"/>
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="theme-color" content="#5b7980"/>
+    
+      <link rel="icon" sizes="180x180" type="image/png" href="https://http4s.github.io/http4s-grpc/img/logo.png"/>
+    
+      <link rel="icon"  type="image/svg+xml" href="img/logo.svg"/>
+    
+    <link rel="apple-touch-icon" href="https://http4s.github.io/http4s-grpc/img/logo.png"/>
+    
+    <link rel="stylesheet" type="text/css" href="helium/site/icofont.min.css" />
     <link rel="stylesheet" type="text/css" href="helium/site/laika-helium.css" />
-  <script src="helium/site/laika-helium.js"></script>
-  
-  
-  <script> /* for avoiding page load transitions */ </script>
-</head>
+    <link rel="stylesheet" type="text/css" href="helium/site/landing-page.css" />
+    <link rel="stylesheet" type="text/css" href="css/site.css" />
+    <script src="helium/site/laika-helium.js"></script>
+    
+    <script> /* for avoiding page load transitions */ </script>
+  </head>
 
   <body>
 
-    <header id="top-bar" class="light-default dark-default">
-
-  <div class="row">
-    <a id="nav-icon">
-      <i class="icofont-laika navigationMenu" title="Navigation">&#xefa2;</i>
-    </a>
-    
-    
-  </div>
-
-  <a class="image-link" href="https://http4s.org"><img src="images/http4s-logo-text-dark.svg"></a>
-
-  <div class="row links">
-    
-    <a class="icon-link svg-link" href="https://github.com/http4s/http4s-grpc"><span class="github" title="Source Code"><svg class="svg-icon" width="100%" height="100%" viewBox="0 0 100 100" version="1.1" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <div id="header-tint"></div>
+    <div id="header" class="light-inverted dark-inverted">
+      <div id="header-left">
+         <img src="img/logo.svg" alt="" height="150"> 
+         <h1>Http4s gRPC</h1> 
+         <h2>Functional gRPC for Scala</h2> 
+        <div class="row links">
+          <a class="button-link" href="overview.html">Documentation</a>
+          <span class="row links"><a class="icon-link svg-link" href="api/org/http4s/grpc.html"><span class="scaladoc" title="Scaladoc"><svg class="svg-icon" width="100%" height="100%" viewBox="-2.234 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!--
+    Scaladoc logo from Scala 3 (https://github.com/scala/scala3)
+    Copyright 2012-2026 EPFL
+    Copyright 2012-2026 Lightbend, Inc. dba Akka
+    Licensed under Apache 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+    Changes: kept only the logo part, cut out the Scala logo, removed hidden shading
+  -->
   <g class="svg-shape">
-    <path d="M49.995,1c-27.609,-0 -49.995,22.386 -49.995,50.002c-0,22.09 14.325,40.83 34.194,47.444c2.501,0.458 3.413,-1.086 3.413,-2.412c0,-1.185 -0.043,-4.331 -0.067,-8.503c-13.908,3.021 -16.843,-6.704 -16.843,-6.704c-2.274,-5.773 -5.552,-7.311 -5.552,-7.311c-4.54,-3.103 0.344,-3.042 0.344,-3.042c5.018,0.356 7.658,5.154 7.658,5.154c4.46,7.64 11.704,5.433 14.552,4.156c0.454,-3.232 1.744,-5.436 3.174,-6.685c-11.102,-1.262 -22.775,-5.553 -22.775,-24.713c-0,-5.457 1.949,-9.92 5.147,-13.416c-0.516,-1.265 -2.231,-6.348 0.488,-13.233c0,0 4.199,-1.344 13.751,5.126c3.988,-1.108 8.266,-1.663 12.518,-1.682c4.245,0.019 8.523,0.574 12.517,1.682c9.546,-6.47 13.736,-5.126 13.736,-5.126c2.728,6.885 1.013,11.968 0.497,13.233c3.204,3.496 5.141,7.959 5.141,13.416c0,19.209 -11.691,23.436 -22.83,24.673c1.795,1.544 3.394,4.595 3.394,9.26c0,6.682 -0.061,12.076 -0.061,13.715c0,1.338 0.899,2.894 3.438,2.406c19.853,-6.627 34.166,-25.354 34.166,-47.438c-0,-27.616 -22.389,-50.002 -50.005,-50.002"/>
+    <path fill-rule="evenodd" d="M11.5308 4.90971V15.0071C11.5308 15.2704 11.4262 15.523 11.24 15.7092C11.0538 15.8954 10.8013 16 10.538 16H0.981693C0.796702 16.0013 0.615271 15.9491 0.4592 15.8498C0.318358 15.761 0.202352 15.6379 0.122042 15.492C0.0417313 15.3462 -0.000258878 15.1823 1.20084e-06 15.0158V0.992875C1.20084e-06 0.729552 0.104606 0.477014 0.290804 0.290816C0.477001 0.104618 0.729539 1.33479e-05 0.992863 1.33479e-05H6.63728C6.68899 -0.000456014 6.74005 0.0114593 6.78621 0.0347633L6.80358 0.0422095L6.82592 0.0546201C6.84079 0.0622531 6.85457 0.0718547 6.86688 0.0831653L11.4589 4.67515C11.4787 4.69916 11.495 4.72591 11.5073 4.75458C11.5261 4.80403 11.5341 4.85691 11.5308 4.90971ZM1.86908 7.37446V10.3059C1.86908 10.0577 9.68786 9.5724 9.68786 8.35118V5.41479C9.68786 6.63601 1.86908 7.12376 1.86908 7.36825M9.68414 3.93054V4.43814C9.68414 5.65936 1.86536 6.14834 1.86536 6.39035V3.46141C1.86536 3.28642 5.8579 2.98732 8.13528 2.38416L9.68414 3.93054ZM1.86908 11.2765V14.2067C1.86908 13.9584 9.68786 13.4744 9.68786 12.2532V9.32178C9.68786 10.543 1.86908 11.032 1.86908 11.2765Z"/>
+    <path d="M11.5309 4.9097V5.68538C11.5289 5.49046 11.4506 5.30408 11.3128 5.16624C11.175 5.02841 10.9886 4.95012 10.7937 4.94818H6.94631C6.89383 4.94496 6.84256 4.93108 6.79562 4.9074C6.74868 4.88371 6.70705 4.85071 6.67328 4.81042C6.63578 4.76439 6.6102 4.70983 6.59881 4.65156C6.59258 4.62513 6.58967 4.59804 6.59013 4.57089V0.744651C6.59013 0.54823 6.51253 0.35976 6.37422 0.220289C6.23591 0.080818 6.0481 0.00164237 5.85168 5.52132e-06H6.62736C6.67984 -0.000294065 6.73167 0.0116018 6.77877 0.0347555L6.79614 0.0422017L6.81848 0.0546123C6.83335 0.0622453 6.84713 0.0718469 6.85944 0.0831574L11.4514 4.67514C11.4713 4.69915 11.4876 4.7259 11.4998 4.75457C11.5212 4.80346 11.5317 4.85637 11.5309 4.9097Z"/>
   </g>
-</svg></span></a>
-    
-    <a class="icon-link glyph-link" href="https://discord.gg/XF3CXcMzqD"><i class="icofont-laika chat" title="Chat">&#xeed5;</i></a>
-    
-  </div>  
-
-</header>
-    
-    <nav id="sidebar">
-
-  <div class="row">
-    
-    <a class="icon-link svg-link" href="https://github.com/http4s/http4s-grpc"><span class="github" title="Source Code"><svg class="svg-icon" width="100%" height="100%" viewBox="0 0 100 100" version="1.1" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+</svg></span></a><a class="icon-link svg-link" href="https://github.com/http4s/http4s-grpc"><span class="github" title="GitHub"><svg class="svg-icon" width="100%" height="100%" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!--
+    Bootstrap Icons (https://icons.getbootstrap.com/)
+    Copyright 2019-2024 The Bootstrap Authors
+    Licensed under MIT (https://github.com/twbs/icons/blob/main/LICENSE)
+  -->
   <g class="svg-shape">
-    <path d="M49.995,1c-27.609,-0 -49.995,22.386 -49.995,50.002c-0,22.09 14.325,40.83 34.194,47.444c2.501,0.458 3.413,-1.086 3.413,-2.412c0,-1.185 -0.043,-4.331 -0.067,-8.503c-13.908,3.021 -16.843,-6.704 -16.843,-6.704c-2.274,-5.773 -5.552,-7.311 -5.552,-7.311c-4.54,-3.103 0.344,-3.042 0.344,-3.042c5.018,0.356 7.658,5.154 7.658,5.154c4.46,7.64 11.704,5.433 14.552,4.156c0.454,-3.232 1.744,-5.436 3.174,-6.685c-11.102,-1.262 -22.775,-5.553 -22.775,-24.713c-0,-5.457 1.949,-9.92 5.147,-13.416c-0.516,-1.265 -2.231,-6.348 0.488,-13.233c0,0 4.199,-1.344 13.751,5.126c3.988,-1.108 8.266,-1.663 12.518,-1.682c4.245,0.019 8.523,0.574 12.517,1.682c9.546,-6.47 13.736,-5.126 13.736,-5.126c2.728,6.885 1.013,11.968 0.497,13.233c3.204,3.496 5.141,7.959 5.141,13.416c0,19.209 -11.691,23.436 -22.83,24.673c1.795,1.544 3.394,4.595 3.394,9.26c0,6.682 -0.061,12.076 -0.061,13.715c0,1.338 0.899,2.894 3.438,2.406c19.853,-6.627 34.166,-25.354 34.166,-47.438c-0,-27.616 -22.389,-50.002 -50.005,-50.002"/>
+    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
   </g>
-</svg></span></a>
-    
-    <a class="icon-link glyph-link" href="https://discord.gg/XF3CXcMzqD"><i class="icofont-laika chat" title="Chat">&#xeed5;</i></a>
-    
-  </div>
-
-  <ul class="nav-list">
-    <li class="level1 active nav-leaf"><a href="#">http4s-grpc</a></li>
-    <li class="level1 nav-header">Related Projects</li>
-    <li class="level2 nav-leaf"><a href="https://http4s.org/">http4s</a></li>
-    <li class="level2 nav-leaf"><a href="https://github.com/http4s/blaze">blaze</a></li>
-    <li class="level2 nav-leaf"><a href="https://github.com/http4s/http4s-armeria">http4s-armeria</a></li>
-    <li class="level2 nav-leaf"><a href="https://github.com/http4s/http4s-curl/">http4s-curl</a></li>
-    <li class="level2 nav-leaf"><a href="https://http4s.github.io/http4s-dom/">http4s-dom</a></li>
-    <li class="level2 nav-leaf"><a href="https://http4s.github.io/http4s-finagle/docs/">http4s-finagle</a></li>
-    <li class="level2 nav-leaf"><a href="https://jdk-http-client.http4s.org/">http4s-jdk-http-client</a></li>
-    <li class="level2 nav-leaf"><a href="https://github.com/http4s/http4s-jetty/">http4s-jetty</a></li>
-    <li class="level2 nav-leaf"><a href="https://github.com/http4s/http4s-netty/">http4s-netty</a></li>
-    <li class="level2 nav-leaf"><a href="https://http4s.github.io/http4s-servlet/">http4s-servlet</a></li>
-    <li class="level2 nav-leaf"><a href="https://github.com/http4s/rho/">rho</a></li>
-    <li class="level2 nav-leaf"><a href="https://github.com/http4s/http4s-boopickle/">http4s-boopickle</a></li>
-    <li class="level2 nav-leaf"><a href="https://github.com/http4s/http4s-fabric/">http4s-fabric</a></li>
-    <li class="level2 nav-leaf"><a href="https://http4s.github.io/http4s-fs2-data/">http4s-fs2-data</a></li>
-    <li class="level2 nav-leaf"><a href="https://http4s.github.io/http4s-scala-xml/">http4s-scala-xml</a></li>
-    <li class="level2 nav-leaf"><a href="https://http4s.github.io/http4s-prometheus-metrics/">http4s-prometheus-metrics</a></li>
-    <li class="level2 nav-leaf"><a href="https://github.com/http4s/http4s-scalatags/">http4s-scalatags</a></li>
-    <li class="level2 nav-leaf"><a href="https://http4s.github.io/http4s-session/">http4s-session</a></li>
-    <li class="level2 nav-leaf"><a href="https://github.com/http4s/http4s-twirl/">http4s-twirl</a></li>
-    <li class="level2 nav-leaf"><a href="https://http4s.github.io/sbt-http4s-org/">sbt-http4s-org</a></li>
-    <li class="level2 nav-leaf"><a href="https://github.com/typelevel/feral/">feral</a></li>
-  </ul>
-
-</nav>
-
-    <div id="container">
-
-      
-<nav id="page-nav">
-  <p class="header"><a href="#">http4s-grpc</a></p>
-
-  <ul class="nav-list">
-    <li class="level1 nav-leaf"><a href="#quick-start">Quick Start</a></li>
-  </ul>
-
-  <p class="footer"></p>
-</nav>
-
-
-      <main class="content">
-
-        <h1 id="http4s-grpc" class="title">http4s-grpc</h1>
-        <p>A pure Scala <a href="https://grpc.io/">gRPC</a> implementation! Use it with <a href="https://http4s.org/v0.23/docs/integrations.html#ember">http4s Ember</a> or any other applicable Backend and deploy on JVM, Node.js, and Native.</p>
-        <p>The generated APIs use Cats Effect and FS2, and are nearly drop-in replacements for code generated by <a href="https://github.com/typelevel/fs2-grpc">fs2-grpc</a>.</p>
+</svg></span></a><a class="icon-link svg-link" href="https://discord.gg/md6eEqBfNE"><span class="discord" title="Discord"><svg class="svg-icon" width="100%" height="100%" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!--
+    Bootstrap Icons (https://icons.getbootstrap.com/)
+    Copyright 2019-2024 The Bootstrap Authors
+    Licensed under MIT (https://github.com/twbs/icons/blob/main/LICENSE)
+  -->
+  <g class="svg-shape">
+    <path d="M13.545 2.907a13.2 13.2 0 0 0-3.257-1.011.05.05 0 0 0-.052.025c-.141.25-.297.577-.406.833a12.2 12.2 0 0 0-3.658 0 8 8 0 0 0-.412-.833.05.05 0 0 0-.052-.025c-1.125.194-2.22.534-3.257 1.011a.04.04 0 0 0-.021.018C.356 6.024-.213 9.047.066 12.032q.003.022.021.037a13.3 13.3 0 0 0 3.995 2.02.05.05 0 0 0 .056-.019q.463-.63.818-1.329a.05.05 0 0 0-.01-.059l-.018-.011a9 9 0 0 1-1.248-.595.05.05 0 0 1-.02-.066l.015-.019q.127-.095.248-.195a.05.05 0 0 1 .051-.007c2.619 1.196 5.454 1.196 8.041 0a.05.05 0 0 1 .053.007q.121.1.248.195a.05.05 0 0 1-.004.085 8 8 0 0 1-1.249.594.05.05 0 0 0-.03.03.05.05 0 0 0 .003.041c.24.465.515.909.817 1.329a.05.05 0 0 0 .056.019 13.2 13.2 0 0 0 4.001-2.02.05.05 0 0 0 .021-.037c.334-3.451-.559-6.449-2.366-9.106a.03.03 0 0 0-.02-.019m-8.198 7.307c-.789 0-1.438-.724-1.438-1.612s.637-1.613 1.438-1.613c.807 0 1.45.73 1.438 1.613 0 .888-.637 1.612-1.438 1.612m5.316 0c-.788 0-1.438-.724-1.438-1.612s.637-1.613 1.438-1.613c.807 0 1.451.73 1.438 1.613 0 .888-.631 1.612-1.438 1.612"/>
+  </g>
+</svg></span></a></span>
+        </div>
+      </div>
+      <div id="header-right">
         
-        <h2 id="quick-start" class="section"><a class="anchor-link left" href="#quick-start"><i class="icofont-laika link">&#xef71;</i></a>Quick Start</h2>
-        <p>First add the plugin to <code>project/plugins.sbt</code>.</p>
-        <pre class="keep-together pdf epub"><code class="nohighlight"><span class="identifier">addSbtPlugin</span><span>(</span><span class="string-literal">&quot;org.http4s&quot;</span><span> % </span><span class="string-literal">&quot;sbt-http4s-grpc&quot;</span><span> % </span><span class="string-literal">&quot;0.4.0&quot;</span><span>)</span></code></pre>
-        <p>Then in your <code>build.sbt</code> enable the <code>Http4sGrpcPlugin</code> to configure the http4s-grpc codegen. In addition, you will need to configure the <a href="https://scalapb.github.io/">ScalaPB</a> codegen by following their <a href="https://scalapb.github.io/docs/installation">installation docs</a>.</p>
-        <pre class="keep-together pdf epub"><code class="nohighlight"><span class="identifier">enablePlugins</span><span>(</span><span class="type-name">Http4sGrpcPlugin</span><span>)
-</span><span class="type-name">Compile</span><span> / </span><span class="type-name">PB</span><span>.</span><span class="identifier">targets</span><span> ++= </span><span class="type-name">Seq</span><span>(
-  </span><span class="comment">// set grpc = false because http4s-grpc generates its own code
-</span><span>  </span><span class="identifier">scalapb</span><span>.</span><span class="identifier">gen</span><span>(</span><span class="identifier">grpc</span><span> = </span><span class="boolean-literal">false</span><span>) -&gt; (</span><span class="type-name">Compile</span><span> / </span><span class="identifier">sourceManaged</span><span>).</span><span class="identifier">value</span><span> / </span><span class="string-literal">&quot;scalapb&quot;</span><span>
-)</span></code></pre>
-        <p>The plugin currently depends on a pre-release version of <a href="https://github.com/thesamet/sbt-protoc">sbt-protoc</a>. It is also available for sbt 2.x, where it additionally depends on a pre-release version of <a href="https://scalapb.github.io/">ScalaPB</a>.</p>
-
+          <p>Latest Release</p>
+          <p class="large">0.4.0</p>
         
-<hr class="footer-rule"/>
-<footer>
-  http4s-grpc is a <a href="https://typelevel.org/">Typelevel</a> project distributed under the <a href="https://opensource.org/licenses/MIT">MIT</a> license.
-</footer>
-
-
-      </main>
-
+        
+          <p>License</p>
+          <p class="large">MIT</p>
+        
+        
+          <div id="docs">
+            <p>Documentation</p>
+            <ul>
+              
+                <li><a class="text-link" href="overview.html">Overview</a></li>
+              
+                <li><a class="text-link" href="quick-example.html">Quick Example</a></li>
+              
+                <li><a class="text-link" href="code-generation.html">Code Generation</a></li>
+              
+                <li><a class="text-link" href="servers.html">Servers</a></li>
+              
+                <li><a class="text-link" href="clients.html">Clients</a></li>
+              
+                <li><a class="text-link" href="errors.html">Errors</a></li>
+              
+            </ul>
+          </div>
+        
+        
+          <p class="medium"><a class="text-link" href="https://github.com/http4s/http4s-grpc/releases">Releases</a></p>
+        
+      </div>
     </div>
+    
+    
+    
+    <main>
+      <p><a href="https://typelevel.org"><img src="https://img.shields.io/badge/typelevel-organization%20project-ff6169" alt="Typelevel Organization Project"></a>
+      <a href="https://github.com/http4s/http4s-grpc/actions"><img src="https://img.shields.io/github/actions/workflow/status/http4s/http4s-grpc/ci.yml?branch=main" alt="GitHub Actions"></a>
+      <a href="https://discord.gg/md6eEqBfNE"><img src="https://img.shields.io/discord/632277896739946517?color=5865f2" alt="Discord"></a>
+      <a href="https://index.scala-lang.org/http4s/http4s-grpc"><img src="https://img.shields.io/maven-central/v/org.http4s/http4s-grpc_3?label=version&color=orange" alt="Version"></a></p>
+      <p>Pure <a href="https://grpc.io">gRPC</a> for <a href="https://http4s.org">http4s</a>, with clients and servers generated from <a href="https://protobuf.dev">Protobuf</a>.</p>
+      <p>Project is under active development. Feedback and contributions welcome.</p>
+      
+      <h3 id="getting-started" class="section"><a class="anchor-link left" href="#getting-started"><i class="icofont-laika link">&#xef71;</i></a>Getting Started</h3>
+      <p>To get started with <a href="https://scala-sbt.org">sbt</a>, add the following line to <code>project/plugins.sbt</code>.</p>
+      <pre class="keep-together pdf epub"><code class="nohighlight"><span class="identifier">addSbtPlugin</span><span>(</span><span class="string-literal">&quot;org.http4s&quot;</span><span> % </span><span class="string-literal">&quot;sbt-http4s-grpc&quot;</span><span> % </span><span class="string-literal">&quot;0.4.0&quot;</span><span>)</span></code></pre>
+      <p>Published for sbt 1.x and 2.x, with code generated for Scala 2.13 and 3.3, <a href="https://www.scala-js.org">Scala.js</a> 1.23 and <a href="https://scala-native.org">Scala Native</a> 0.5.</p>
+      <p>For changes between versions, please refer to the <a href="https://github.com/http4s/http4s-grpc/releases">release notes</a>.</p>
+    </main>
+    
 
   </body>
-
 </html>
