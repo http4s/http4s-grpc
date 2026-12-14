@@ -22,7 +22,7 @@ Compile / PB.targets ++= Seq(
 
 Code is then generated for `.proto` files in `src/main/protobuf` when compiling. The plugin also adds the `@CORE_MODULE_NAME@` library as a dependency, including for Scala.js and Scala Native projects. For more ScalaPB options, refer to the [ScalaPB documentation](https://scalapb.github.io/docs/installation).
 
-The plugin is available for sbt 1.x and 2.x. It depends on a pre-release version of sbt-protoc, and on sbt 2.x also on a pre-release version of ScalaPB.
+The plugin is available for sbt 1.x and 2.x.
 
 ### Generator Options
 

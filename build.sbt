@@ -4,7 +4,7 @@ inThisBuild(
   Seq(
     crossScalaVersions := Seq(scala213Version, scala3Version),
     scalaVersion := scala3Version,
-    tlBaseVersion := "0.4",
+    tlBaseVersion := "0.5",
     organizationName := "Christopher Davenport",
     startYear := Some(2023),
     licenses := Seq(License.MIT),
@@ -27,18 +27,17 @@ inThisBuild(
 val catsEffectVersion = "3.7.1"
 val catsVersion = "2.13.0"
 val fs2Version = "3.16.0"
-val googleCommonProtosVersion = "2.78.0-1"
+val googleCommonProtosVersion = "2.78.0-2"
 val http4sVersion = "0.23.39"
 val munitCatsEffectVersion = "2.2.1"
 val sbt2Version = "2.1.0"
 val sbtPlatformDepsVersion = "1.0.2"
-val sbtProtocVersion = "1.1.0-RC2"
+val sbtProtocVersion = "1.1.0"
 val scala212Version = "2.12.21"
 val scala213Version = "2.13.18"
 val scala3PluginVersion = "3.9.0"
 val scala3Version = "3.3.9"
 val scalaCheckEffectMunitVersion = "2.1.0"
-val scalapbSbt2Version = "1.0.0-alpha.6"
 val scalapbVersion = scalapb.compiler.Version.scalapbVersion
 val slf4jNopVersion = "2.0.20"
 
@@ -80,6 +79,7 @@ lazy val core = crossProject(JVMPlatform, JSPlatform, NativePlatform)
 
 lazy val codeGeneratorSettings = Seq(
   name := "http4s-grpc-generator",
+  libraryDependencies += "com.thesamet.scalapb" %% "compilerplugin" % scalapbVersion,
   unusedCompileDependenciesFilter -= moduleFilter(),
   headerSources / excludeFilter := HiddenFileFilter || "*Http4sGrpcCodeGenerator.scala" || "*Http4sGrpcServicePrinter.scala",
 )
@@ -87,12 +87,7 @@ lazy val codeGeneratorSettings = Seq(
 lazy val codeGenerator = project
   .in(file("codegen/generator"))
   .settings(codeGeneratorSettings)
-  .settings(
-    crossScalaVersions := Seq(scala212Version),
-    libraryDependencies ++= Seq(
-      "com.thesamet.scalapb" %% "compilerplugin" % scalapbVersion
-    ),
-  )
+  .settings(crossScalaVersions := Seq(scala212Version))
   .disablePlugins(ScalafixPlugin)
 
 lazy val codeGeneratorSbt2 = project
@@ -102,9 +97,6 @@ lazy val codeGeneratorSbt2 = project
     Compile / scalaSource := (codeGenerator / Compile / scalaSource).value,
     scalaVersion := scala3Version,
     crossScalaVersions := Seq(scala3Version),
-    libraryDependencies ++= Seq(
-      "com.thesamet.scalapb" %% "compilerplugin" % scalapbSbt2Version
-    ),
     tlVersionIntroduced := Map("3" -> "0.4.0"),
   )
   .disablePlugins(ScalafixPlugin)
@@ -140,22 +132,19 @@ lazy val codeGeneratorPlugin = project
       "codeGeneratorClass" -> codegenFullName,
     ),
     addSbtPlugin("com.thesamet" % "sbt-protoc" % sbtProtocVersion),
+    libraryDependencies += "com.thesamet.scalapb" %% "compilerplugin" % scalapbVersion,
     libraryDependencies ++= {
       val sbtV = (pluginCrossBuild / sbtBinaryVersion).value
       val scalaV = (update / scalaBinaryVersion).value
       if (scalaV == "2.12")
         Seq(
-          "com.thesamet.scalapb" %% "compilerplugin" % scalapbVersion,
           Defaults.sbtPluginExtra(
             "org.portable-scala" % "sbt-platform-deps" % sbtPlatformDepsVersion,
             sbtV,
             scalaV,
-          ),
+          )
         )
-      else
-        Seq(
-          "com.thesamet.scalapb" %% "compilerplugin" % scalapbSbt2Version
-        )
+      else Seq.empty
     },
     scripted := scripted
       .dependsOn(
@@ -244,7 +233,7 @@ lazy val docs = project
         genModule(codegenFullName + "$") -> (Compile / sourceManaged).value / "http4s-grpc",
       ),
       libraryDependencies ++= Seq(
-        "com.thesamet.scalapb.common-protos" %% "proto-google-common-protos-scalapb_0.11" % googleCommonProtosVersion,
+        "com.thesamet.scalapb.common-protos" %% "proto-google-common-protos-scalapb_1.0" % googleCommonProtosVersion,
         "org.http4s" %% "http4s-ember-client" % http4sVersion,
         "org.http4s" %% "http4s-ember-server" % http4sVersion,
         "org.slf4j" % "slf4j-nop" % slf4jNopVersion % Runtime,
@@ -274,7 +263,6 @@ lazy val docs = project
         "SCALA_JS_MAJOR_MINOR_VERSION" -> scalaJsMajorMinorVersion,
         "SCALA_NATIVE_MAJOR_MINOR_VERSION" -> scalaNativeMajorMinorVersion,
         "SCALA_PUBLISH_VERSIONS" -> crossScalaVersionsOf(core.jvm).value,
-        "SCALAPB_SBT2_VERSION" -> scalapbSbt2Version,
         "SCALAPB_VERSION" -> scalapbVersion,
       ),
       tlSiteHelium := {

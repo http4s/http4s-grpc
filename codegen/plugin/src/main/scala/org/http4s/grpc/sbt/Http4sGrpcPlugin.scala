@@ -59,5 +59,5 @@ object Http4sGrpcPlugin extends AutoPlugin {
           (Compile / http4sGrpcScalaPBOptions).value,
         ),
       libraryDependencies += PlatformCompat.coreDependency.value,
-    ) ++ PlatformCompat.projectSettings
+    )
 }
