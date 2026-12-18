@@ -213,7 +213,7 @@
   </span><span class="identifier">scalapb</span><span>.</span><span class="identifier">gen</span><span>(</span><span class="identifier">grpc</span><span> = </span><span class="boolean-literal">false</span><span>) -&gt; (</span><span class="type-name">Compile</span><span> / </span><span class="identifier">sourceManaged</span><span>).</span><span class="identifier">value</span><span> / </span><span class="string-literal">&quot;scalapb&quot;</span><span>
 )</span></code></pre>
         <p>Code is then generated for <code>.proto</code> files in <code>src/main/protobuf</code> when compiling. The plugin also adds the <code>http4s-grpc</code> library as a dependency, including for Scala.js and Scala Native projects. For more ScalaPB options, refer to the <a href="https://scalapb.github.io/docs/installation">ScalaPB documentation</a>.</p>
-        <p>The plugin is available for sbt 1.x and 2.x. It depends on a pre-release version of sbt-protoc, and on sbt 2.x also on a pre-release version of ScalaPB.</p>
+        <p>The plugin is available for sbt 1.x and 2.x.</p>
         
         <h3 id="generator-options" class="section"><a class="anchor-link left" href="#generator-options"><i class="icofont-laika link">&#xef71;</i></a>Generator Options</h3>
         <p>Code for services is generated separately from ScalaPB, so options which affect naming, like <code>flatPackage</code>, have to be passed to both generators. Use <code>http4sGrpcScalaPBOptions</code> to pass ScalaPB options to http4s-grpc.</p>
