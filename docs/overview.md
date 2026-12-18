@@ -63,7 +63,7 @@ Refer to the table below for dependencies and version support across modules.
 | Module                 | Dependencies                                                                                                                                                                                                                                                               | Versions                          |
 | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
 | `@CORE_MODULE_NAME@`   | [cats-effect @CATS_EFFECT_VERSION@](https://github.com/typelevel/cats-effect), [fs2 @FS2_VERSION@](https://github.com/typelevel/fs2), [http4s @HTTP4S_VERSION@](https://github.com/http4s/http4s), [scalapb-runtime @SCALAPB_VERSION@](https://github.com/scalapb/ScalaPB) | Scala @CORE_CROSS_SCALA_VERSIONS@ |
-| `@PLUGIN_MODULE_NAME@` | [sbt-protoc @SBT_PROTOC_VERSION@](https://github.com/thesamet/sbt-protoc), [scalapb @SCALAPB_VERSION@](https://github.com/scalapb/ScalaPB) on sbt 1.x and [scalapb @SCALAPB_SBT2_VERSION@](https://github.com/scalapb/ScalaPB) on sbt 2.x                                  | sbt 1.x and 2.x                   |
+| `@PLUGIN_MODULE_NAME@` | [sbt-protoc @SBT_PROTOC_VERSION@](https://github.com/thesamet/sbt-protoc), [scalapb @SCALAPB_VERSION@](https://github.com/scalapb/ScalaPB)                                                                                                                                 | sbt 1.x and 2.x                   |
 
 ## Participation
 

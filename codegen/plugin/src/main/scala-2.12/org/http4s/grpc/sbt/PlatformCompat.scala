@@ -27,6 +27,4 @@ import org.portablescala.sbtplatformdeps.PlatformDepsPlugin.autoImport._
 private[sbt] object PlatformCompat {
   def coreDependency: Def.Initialize[ModuleID] =
     Def.setting(BuildInfo.organization %%% BuildInfo.coreModule % BuildInfo.version)
-
-  def projectSettings: Seq[Def.Setting[_]] = Nil
 }

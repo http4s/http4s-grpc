@@ -22,18 +22,8 @@
 package org.http4s.grpc.sbt
 
 import sbt._
-import sbt.Keys._
 
 private[sbt] object PlatformCompat {
   def coreDependency: Def.Initialize[ModuleID] =
     Def.setting(BuildInfo.organization %% BuildInfo.coreModule % BuildInfo.version)
-
-  def projectSettings: Seq[Def.Setting[?]] =
-    List(
-      // Silence eviction warnings until scalapb 1.0.0 final
-      libraryDependencySchemes ++= Seq(
-        "com.thesamet.scalapb" %% "scalapb-runtime" % VersionScheme.Always,
-        "com.thesamet.scalapb" %% "lenses" % VersionScheme.Always,
-      )
-    )
 }
