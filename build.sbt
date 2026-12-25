@@ -11,7 +11,7 @@ inThisBuild(
     developers := List(
       tlGitHubDev("christopherdavenport", "Christopher Davenport")
     ),
-    githubWorkflowOSes := Seq("ubuntu-latest"),
+    githubWorkflowOSes := Seq("ubuntu-24.04"),
     githubWorkflowJavaVersions := Seq(JavaSpec.temurin("17")),
     githubWorkflowBuildPostamble += WorkflowStep.Sbt(
       List("codeGeneratorPlugin/scripted"),
