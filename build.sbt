@@ -9,7 +9,11 @@ inThisBuild(
     startYear := Some(2023),
     licenses := Seq(License.MIT),
     developers := List(
-      tlGitHubDev("christopherdavenport", "Christopher Davenport")
+      tlGitHubDev("armanbilge", "Arman Bilge"),
+      tlGitHubDev("danicheg", "Daniel Esik"),
+      tlGitHubDev("hamnis", "Erlend Hamnaberg"),
+      tlGitHubDev("valencik", "Andrew Valencik"),
+      tlGitHubDev("vlovgr", "Viktor Rudebeck"),
     ),
     githubWorkflowOSes := Seq("ubuntu-24.04"),
     githubWorkflowJavaVersions := Seq(JavaSpec.temurin("17")),
