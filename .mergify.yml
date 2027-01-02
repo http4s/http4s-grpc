@@ -16,6 +16,6 @@ pull_request_rules:
   - status-success=Test (ubuntu-24.04, 3, temurin@17, http4s-grpcJVM)
   - status-success=Test (ubuntu-24.04, 3, temurin@17, http4s-grpcJS)
   - status-success=Test (ubuntu-24.04, 3, temurin@17, http4s-grpcNative)
-  - status-success=Generate Site (ubuntu-22.04, temurin@17)
+  - status-success=Generate Site (ubuntu-24.04, temurin@17)
   actions:
     merge: {}
